@@ -32,23 +32,40 @@ Google hacking, also known as Google dorking, is a technique that involves using
 
 site: This operator allows you to search for pages that are within a specific website or domain. For example, "site:example.com" would search for pages that are on the example.com domain.
 Following searches for all the sites that is in the domain yahoo.com
+## output
+![Alt text](<img/Pen Test Tools Categories:.png>)
 
 filetype: This operator allows you to search for files of a specific type. For example, "filetype:pdf" would search for all PDF files.
 Following searches for pdf file in the domain yahoo.com
-
+## output
+![Alt text](img/Ex3-2.png)
 
 
 intext: This operator allows you to search for pages that contain specific text within the body of the page. For example, "intext:password" would search for pages that contain the word "password" within the body of the page.
 
+## output
+![Alt text](img/ex3-3.png)
 
 inurl: This operator allows you to search for pages that contain specific text within the URL. For example, "inurl:admin" would search for pages that contain the word "admin" within the URL.
 
+
+## output
+![Alt text](img/ex3-4.png)
+
+
 intitle: This operator allows you to search for pages that contain specific text within the title tag. For example, "intitle:index of" would search for pages that contain "index of" within the title tag.
+
+## output
+![Alt text](img/ex3-5.png)
 
 link: This operator allows you to search for pages that link to a specific URL. For example, "link:example.com" would search for pages that link to the example.com domain.
 
-cache: This operator allows you to view the cached version of a page. For example, "cache:example.com" would show the cached version of the example.com website.
+## output
+![Alt text](img/ex3-6.png)
 
+cache: This operator allows you to view the cached version of a page. For example, "cache:example.com" would show the cached version of the example.com website.
+## output
+![Alt text](img/ex3-7.png)
  
 #DNS Enumeration
 
@@ -62,7 +79,7 @@ Top level domain expansion
 ## OUTPUT:
 
 
-
+![Alt text](img/ex3-8.png)
 
 
 
@@ -96,9 +113,9 @@ Telnet allows to connect to remote host based on the port no. For smtp port no i
 telnet <host address> 25 to connect
 and issue appropriate commands
   
- ##Output
+ ## Output
   
-  
+  ![Alt text](img/ex3-9.png)
 
 ## nmap –script smtp-enum-users.nse <hostname>
 
@@ -107,7 +124,7 @@ The smtp-enum-users.nse script attempts to enumerate the users on a SMTP server 
 
 ## OUTPUT:
 
-
+![Alt text](img/ex3-10.png)
 ## RESULT:
 The Google hacking keywords and enumeration tools were identified and executed successfully
 
